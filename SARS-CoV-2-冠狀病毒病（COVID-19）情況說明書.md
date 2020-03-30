@@ -2,30 +2,6 @@
 
 # 目錄
 
-[1. 傳播途徑](#1.傳播途徑)
-[2. 病程和人口影響](#2.病程和人口影響)
-3. 基本傳染數（R0）
-4. 潛伏期跟傳播間隔（？）
-5. 傳染性持續時間
-6. 表現指數
-7. 漏報
-8. 死亡病例佔比，致死性
-9. 從病發到肺炎的時間
-10. 從病發到住院的時間
-11. 從病發到急性肺衰竭（ARDS）的時間
-12. 從病發到 ITS 的時間
-13. 從住院到 ITS 的時間
-14. 住院時長
-15. 患者中的住院治療佔比
-16. 需輔助呼吸的住院患者佔比
-17. 在 ITS 治療的住院患者佔比
-18. 侵入性輔助呼吸與體外膜氧合（ECMO）佔比
-19. ITS 患者中的死亡佔比
-20. Asymptomatische/präsymptomatische Ausscheidung bzw. Übertragung
-21. Tenazität; Inaktivierung des Virus auf Oberflächen
-22. 疫苗接種
-參考文獻
-
 # 1.傳播途徑
 
 Der Hauptübertragungsweg in der Bevölkerung scheint die Tröpfcheninfektion zu sein. Theoretisch möglich sind auch Schmierinfektion und eine Ansteckung über die Bindehaut der Augen.
@@ -89,80 +65,79 @@ Kinder: Über die Verläufe bei Kindern liegen bisher ebenfalls nur sehr wenige 
 Bislang liegen keine Informationen zu Langzeitfolgen von COVID-19 vor.
 nach oben
 
-# 3. Basisreproduktionszahl (R0)
-
+# 3.基本傳染數（R0）
 Verschiedene Studien verorten die Zahl der Zweitinfektionen, die von einem Fall ausgehen (Basisreproduktionszahl R0), zwischen 2,4 und 3,3. Dabei wurden einzelne Studien mit deutlich höheren Schätzwerten nicht berücksichtigt. Dieser Wert kann so interpretiert werden, dass bei einem R0 von etwa 3 ungefähr zwei Drittel aller Übertragungen verhindert werden müssen, um die Epidemie unter Kontrolle zu bringen (21). Das R0 in China wurde im WHO-China Joint Mission Report in der Abwesenheit von Maßnahmen als 2–2,5 angegeben (13).
 nach oben
 
-# 4. Inkubationszeit und serielles Intervall
+# 4.潛伏期跟傳播間隔（？）
 Die Inkubationszeit gibt die Zeit von der Ansteckung bis zum Beginn der Erkrankung an. Sie liegt im Mittel (Median) bei 5–6 Tagen (Spannweite 1 bis 14 Tage) (13, 22).
 Das serielle Intervall definiert das durchschnittliche Intervall vom Beginn der Erkrankung eines ansteckenden Falles bis zum Erkrankungsbeginn eines von diesem angesteckten Falles. Das serielle Intervall ist meistens länger als die Inkubationszeit, weil die Ansteckung im Allgemeinen erst dann erfolgt, wenn ein Fall symptomatisch geworden ist. Das serielle Intervall lag in einer Studie mit 425 Patienten im Mittel (Median) bei 7,5 (23) und in einer anderen Studie bei geschätzten vier Tagen, basierend auf der Analyse von 28 Infizierenden/Infizierten-Paaren (24).
 nach oben
 
-# 5. Dauer der Infektiosität
+# 5.傳染性持續時間
 In einer Studie mit neun Patienten wurde die Ausscheidungsdynamik vermehrungsfähiger Viren aus Proben von Rachen und Sputum untersucht (25). Abstrichproben vom Rachen enthielten vermehrungsfähige Viren bis zum vierten Tag nach Symptombeginn, aus dem Sputum bis zum achten Tag nach Symptombeginn. Weder im Stuhl (verfügbare Proben ab dem sechsten Tag nach Symptombeginn), noch im Urin oder Serum konnten vermehrungsfährige Viren (im Urin und Serum auch keine SARS-CoV-2-RNA) nachgewiesen werden.
 nach oben
 
-# 6. Manifestationsindex
+# 6.表現指數
 Der Manifestations-Index beschreibt den Anteil der Infizierten, die auch tatsächlich erkrankt. Drei Studien aus unterschiedlichen Settings (Kreuzfahrtschiffausbruch, evakuierte Reiserückkehrer, Kontakt-basierte Fallsuche) bezifferten Werte von 51 % (26), 69 % (27) bzw. 81 % (14).
 nach oben
 
-# 7. Untererfassung 
+# 7.漏報
 Die von Surveillance-Systemen angegebene Anzahl an Erkrankten unterliegt immer der Gefahr einer mehr oder weniger starken Verzerrung aufgrund der angewendeten Falldefinitionen. In jedem Erhebungssystem besteht die Notwendigkeit, Einzelpersonen aufgrund bestimmter Eigenschaften (Symptomatik; Labortests) zu erfassen. Somit wird immer nur eine Teilmenge erfasst. Die tatsächliche Anzahl Erkrankter muss daher häufig geschätzt werden.
 Mit aller Vorsicht und Unsicherheit könnten zwei Studien zur Schätzung der Untererfassung herangezogen werden: Eine Studie, die noch auf Daten von Januar 2020 basierte, schätzt den Anteil der Infizierten, die im Überwachungssystem von China erfasst wurden auf 5 % (21), eine zweite Studie schätzt den Anteil auf 9,2 % (28). Somit wäre die Anzahl an Infizierten um einen Faktor 20 bzw. 11 größer als angegeben.
 Sollte es in Deutschland zu einer großflächigen Verbreitung der Erkrankung in der Bevölkerung kommen, würde die Anzahl der COVID-19-Erkrankungen mit Arztbesuch mittels Modellierungen aus Daten der Arbeitsgemeinschaft Influenza geschätzt werden (31). Bei der Schätzung der Anzahl an Erkrankten mit oder ohne Arztbesuch könnten Daten aus dem GrippeWeb-Überwachungssystem (grippeweb.rki.de) herangezogen werden.
 nach oben
 
-# 8. Fall-Verstorbenen-Anteil, Letalität
+# 8.死亡病例佔比，致死性
 Fall-Verstorbenen-Anteil (engl. case fatality rate, CFR): Für den Fall-Verstorbenen-Anteil könnte man die Zahl der gemeldeten verstorbenen Fälle durch die Zahl der gemeldeten Fälle, z.B. in China, teilen, oder alternativ, durch die Zahl der Fälle mit bekanntem Endpunkt (genesene und verstorbene Fälle). Ersterer Quotient würde den endgültigen Anteil unterschätzen (da noch nicht von allen Patienten der Endpunkt bekannt ist und Patienten mit längerem Krankheitsverlauf häufiger tödlich verlaufen), bei letzterem Quotient würde der endgültige Anteil überschätzt werden. Am 27.02.2020 z.B. war der erste Anteil für die von China gemeldeten Fälle 3,5 % (2.747 / 78.514), und der zweite 7,7 % (2.747 / (32.926 + 2.747)). Beide Anteile nähern sich einander an, wenn von immer mehr gemeldeten Fällen der Endpunkt bekannt ist. In den anderen chinesischen Provinzen lag der Fall-Verstorbenen-Anteil deutlich niedriger (am 26.02.2020 0,8 % (103 Todesfälle / 13.004 Fälle)), außerhalb Chinas (1,5 % (44 / 2.918)). Der (korrigierte) Fall-Verstorbenen-Anteil bei den Passagieren des Kreuzfahrtschiffs „Princess Diamond“ wurde auf 2,3 %, der (korrigierte) Infizierten-Verstorbenen-Anteil auf 1,2 % geschätzt (32). 
 Eine aktuelle Studie schätzt (unter Anwendung einer anderen Methodik) einen Fall-Verstorbenen-Anteil von 5 % in der Provinz Hubei und 0,8 % für China (ohne Hubei) (33). Guan et al. beziffern den Fall-Verstorbenen-Anteil in einer Patientengruppe von 1.099 Personen (Interquartilsbereich [IQR]: 35–58 Jahre, Mittelwert (Median): 47 Jahre) auf 8,1 % (14 / 173) unter schweren Erkrankungen (Beatmung oder Sepsis) und 0,1 % (1 / 926) bei leichten Erkrankungen (gesamt 1,4 %) (5). Unter Patienten mit sehr schwerem Verlauf (ITS oder Lungenversagen) war der Fall-Verstorbenen-Anteil 22 % (15 / 67) (5).
 Die Letalität beschreibt die Anzahl der verstorbenen Fälle als Anteil der Zahl der (tatsächlich) erkrankten Fälle. Dazu liegen keine verlässlichen Daten vor, weil die tatsächliche Anzahl erkrankter Menschen unbekannt ist und möglicherweise deutlich höher liegt als die Zahl der gemeldeten Erkrankungsfälle (siehe „Tatsächliche Anzahl Erkrankter“). Wenn tatsächlich die Zahl der erkrankten Fälle um einen Faktor 4,5–11,1 unterschätzt ist (siehe „Tatsächliche Anzahl Erkrankter“), dann beträfe das vermutlich v. a. die Zahl der (leichter) Erkrankten, die nicht durch das Überwachungssystem erfasst werden würden. Damit würde sich auch die (näher an der Wirklichkeit liegende) Letalität vermutlich um einen ähnlichen Faktor senken. 
 nach oben
 
-# 9. Zeit von Erkrankungsbeginn bis Pneumonie
+# 9.從病發到肺炎的時間
 In einer Veröffentlichung (chinesische Fallserie [n = 1.099]) betrug diese Zeitspanne vier Tage [IQR]: 2–7 Tage) (5). 
 nach oben
 
-# 10. Zeit von Erkrankungsbeginn bis Hospitalisierung
+# 10.從病發到住院的時間
 In einer chinesischen Fallserie (n = 138 hospitalisierte Fälle, inkl. vieler nosokomialer Infektionen [n = 57], auch unter medizinischem Personal [n = 40]) betrug diese Zeitspanne im Mittel (Median) sieben Tage (IQR: 4–8 Tage) (34). Eine andere Studie berichtet von einer Zeitspanne von 4,5 Tagen (IQR: 2–7 Tage) für leichtere Erkrankungen und 5 Tage (IQR: 4–6,8 Tage) für schwere Verläufe (35).
 nach oben
 
-# 11. Zeit von Erkrankungsbeginn bis zum Akuten Lungenversagen (ARDS)
+# 11.從病發到急性肺衰竭（ARDS）的時間
 In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) acht Tage (IQR: 6–12 Tage) (34), und in einer anderen Veröffentlichung (n = 298 Patienten) 9 Tage (IQR: 7–11 Tage) (35).
 nach oben
 
-# 12. Zeit von Erkrankungsbeginn bis ITS
+# 12.從病發到 ITS 的時間
 In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) 10 Tage (IQR: 6–12 Tage) (34). 
 nach oben
 
-# 13. Zeit von Hospitalisierung bis ITS
+# 13.從住院到 ITS 的時間
 In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) einen Tag (IQR: 0–3 Tage) (34).
 
 Abbildung 2: Zeiträume ausgehend vom Symptombeginn (Tag 0) bis zur Behandlung auf der Intensivstation (ITS); zusammengestellt aus verschiedenen chinesischen Fallserien; SB = Symptombeginn., KH = Krankenhausaufnahme, ITS = Aufnahme auf einer Intensivstation, ARDS = Acute Respiratory Distress Syndrome (akutes Lungenversagen).
 Quelle: Robert Koch-Institut
 nach oben
 
-# 14. Dauer des Krankenhausaufenthalts
+# 14.住院時長
 In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) 10 Tage (IQR: 7–14 Tage; angegeben für die bis dahin Genesenen) (34). Diese Zahl stellt vermutlich eine Unterschätzung dar: Im Bericht der „WHO-China Joint Mission on Coronavirus Disease 2019“ wird genannt, dass milde Fälle im Mittel (Median) einen Krankheitsverlauf von zwei Wochen haben und schwere von 3–6 Wochen (13).
 nach oben
 
-# 15. Anteil der Hospitalisierten unter den Erkrankten 
+# 15.患者中的住院治療佔比
 Dieser Anteil gibt normalerweise einen Eindruck, welcher Anteil der Patienten einen Verlauf hatte, der schwer genug ist, um eine stationäre Behandlung zu veranlassen. Sowohl in China als auch in den vermutlich meisten anderen Ländern ist dieser Anteil jedoch dadurch verzerrt, dass laborbestätigte oder Verdachtsfälle zur Isolation und nicht wegen ihres schweren Verlaufs in ein Krankenhaus aufgenommen wurde. Daher kann dieser Anteil aktuell nicht berechnet werden. Zur Beurteilung der Häufigkeit schwerer Verläufe müssen also andere Indikatoren herangezogen werden.
 nach oben
 
-# 16. Anteil der Hospitalisierten mit Beatmung
+# 16.需輔助呼吸的住院患者佔比
 Es gibt verschiedene Quellen mit einer weiten Spannweite zur Beatmungshäufigkeit, dabei scheint der Anteil innerhalb Hubeis mit ca. 20–25 % (34, 36, 37) deutlich höher zu sein als für ganz China (2–6 %) (5, 17, 38).
 nach oben
 
-# 17. Anteil der Hospitalisierten, die auf ITS behandelt wurden
+# 17.在 ITS 治療的住院患者佔比
 Hierzu liegen keine verlässlichen Informationen vor. In einer chinesischen Fallserie (siehe 9.) wurden 26 % (36 / 138) intensivmedizinisch behandelt (34), in einer anderen (n = 99) waren es 23 % (36). In einer Fallserie außerhalb Hubeis wurde dagegen ein Anteil von 2 % (1 / 62) auf einer Intensivstation behandelt (38).
 nach oben
 
-# 18. Anteil der invasiv beatmeten mit extrakorporaler Membranoxygenierung (ECMO)
+# 18.侵入性輔助呼吸與體外膜氧合（ECMO）佔比
 Hierzu liegen keine verlässlichen Informationen vor. In einer chinesischen Fallserie (inkl. vielen nosokomialen Fällen, inkl. medizinisches Personal) wurden 24 % (4 Patienten mit ECMO / 17 invasiv beatmete Patienten) mit extrakorporaler Membranoxygenierung (vorübergehende technische Lungenersatz-Therapie) versorgt (34). Chen et al. berichten von 43 % (3 Patienten mit ECMO von 7 invasiv beatmeten Patienten) (36). Eine weitere Studie berichtet von 6 % (2 Patienten mit ECMO von 32 invasiv beatmeten Patienten) (35).
 nach oben
 
-# 19. Anteil Verstorbene unter den ITS-Patienten
+# 19.ITS 患者中的死亡佔比
 Hierzu liegen keine verlässlichen Informationen vor, da nicht über Kohorten in den Studien berichtet wurde, die bis zum Ende beobachtet wurden, d. h. wo bei allen ein Endpunkt bekannt war.
 nach oben
 
@@ -177,7 +152,7 @@ nach oben
 Von anderen human-pathogenen Coronaviren ist bekannt, dass sie auf unbelebten Oberflächen, wie Metall, Glas oder Plastik eine gewisse Zeit überleben können. Hierbei hängt die Überlebenszeit von weiteren Einflussfaktoren wie Umgebungstemperatur und Luftfeuchtigkeit ab (41-43). Während beispielsweise in einer Studie HCoV-229E auf Plastik bereits nach 72 Stunden seine Infektiösität verlor, blieb SARS-CoV-1 auf dem selben Medium bis zu sechs Tage infektiös (41). Aufgrund der strukturellen Ähnlichkeit von SARS-CoV-1 und SARS-CoV-2 ist für SARS-CoV-2 eine ähnliche Tenazität zu erwarten. Zur Inaktivierung sind Flächendesinfektionsmittel mit nachgewiesener begrenzt viruzider Wirksamkeit geeignet (43, 44). Desinfektionsmittel mit den Wirkbereichen begrenzt viruzid PLUS und viruzid können ebenfalls eingesetzt werden (44).
 nach oben
 
-# 22.Impfung
+# 22.疫苗接種
 
 Aktuell steht kein Impfstoff zum Schutz vor COVID-19 zur Verfügung. Laut WHO befinden sich derzeit mehr als 40 Impfstoff-Kandidaten in der Entwicklung, die auf unterschiedlichen Plattformen aufbauen (z.B. DNA, RNA, Protein Subunit oder Vektor-Impfstoffe). Fast alle Kandidaten befinden sich derzeit noch in der prä-klinischen Entwicklungsphase; ein Entwickler hat die Verabreichung erster Impfstoffdosen bei Menschen im Rahmen einer Phase 1 Studie Mitte März in den USA bekannt gegeben. Weitere Entwickler haben den Beginn von klinischen Phase 1 Studien für April/Mai angekündigt.
 nach oben
