@@ -32,25 +32,27 @@ Manifestations­index	| 69–86 %
 
 **飛沫傳播**：主要的傳播是通過飛沫實現的，其透過咳嗽與噴嚏形成，透過鼻、口腔和可能的眼部粘膜吸收 (1,2)。
 
-**氣膠傳播**：（飞沫核，小於5微米）：在实验中可以在氣膠中检测到 SARS-CoV-2病毒 (3)；即便如此，这也是人工產生的機械氣膠，與 COVID-19 患者在正常社会交往中、透过咳嗽/噴嚏中所产生的，有根本不同。此外，有兩項研究被專門設計用來檢查，在呼吸道中存在大量病毒的 COVID-19 患者，其周围的室内空气中是否有 SARS-CoV-2 病毒的 RNA，其结果始终为陰性 (4,5)。 因此，目前的研究並未给出，在正常社會交往中，SARS-CoV-2 會透過氣膠傳播的暗示 (6)。
+**氣溶膠傳播**：（飞沫核，小於5微米）：在实验中可以在氣溶膠中检测到 SARS-CoV-2病毒 (3)；即便如此，这也是人工產生的機械氣溶膠，與 COVID-19 患者在正常社会交往中、透过咳嗽/噴嚏中所产生的，有根本不同。此外，有兩項研究被專門設計用來檢查，在呼吸道中存在大量病毒的 COVID-19 患者，其周围的室内空气中是否有 SARS-CoV-2 病毒的 RNA，其结果始终为陰性 (4,5)。 因此，目前的研究並未给出，在正常社會交往中，SARS-CoV-2 會透過氣溶膠傳播的暗示 (6)。
 
-接觸傳播
+**接觸傳播**：a 原則上不排除接觸或觸碰受污染表面的感染方式傳播，目前沒有研究它是如何通過這種途徑傳播的。直接傳播是最能解釋通的傳染鏈，比如通過飛沫的方式經常被證實。b 在新冠患者中常有被檢測出PCR（即聚合酶連鎖反應）陽性的糞便樣品（3-5）。有研究表明，病毒一旦具有繁殖能力就可以通過糞便傳染（6），但數據表明這種傳播方式很少成功。
 
-結膜進入
+**結膜進入**：在63例被檢查的新冠患者中，有3例患者的結膜樣本呈PCR陽性（7）。雖然這不能明確的表明病毒可以通過結膜傳播，但特別在醫學領域應當做出這樣保守的假設。
  
-**從（被感染的）母嬰的垂直傳播（出生前，妊娠中及透過母乳）**
+**從（被感染的）母嬰的垂直傳播（出生前，妊娠中及透過母乳）**：對此只有少量研究（4，8-12）。迄今為止尚未有新冠陽性母親傳染新生兒的證據。目前雖然已有新生兒報告檢測到攜帶新冠病毒，但仍不清楚病毒是在發生在懷孕期間，分娩期間或是分娩後，因此無法做出結論。
+
 
 ## 醫療領域
+在醫療領域（除了垂直傳播）所有潛在的傳播途徑都應重視，必須採取適當措施加以阻止。氣溶膠生成的過程屬於高風險環境，比如支氣管鏡檢查或牙科手術。
 
 [[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 2.病程和人口學影響
 
-Die Krankheitsverläufe sind unspezifisch, vielfältig und variieren stark, von symptomlosen Verläufen bis zu schweren Pneumonien mit Lungenversagen und Tod. Daher lassen sich keine allgemeingültigen Aussagen zum „typischen“ Krankheitsverlauf machen. Aus den kumulierten in China erfassten Fällen (n = 55.924 laborbestätigte Fälle, zum größten Teil aus der Provinz Hubei; Stand 20.02.2020) werden als häufigste Symptome Fieber und Husten berichtet (Abbildung 1). Dabei verliefen rund 80 % der Erkrankungen milde bis moderat. „mild bis moderat“ betrifft Patienten mit oder ohne Pneumonie, ohne Atemnot, mit einer Sauerstoffsättigung im Blut von über 93 % und ohne (CT-diagnostizierte) Lungeninfiltrate, die mehr als die Hälfte der Lunge betreffen (13). Vierzehn Prozent verliefen schwer (mit Atemnot, Sauerstoffsättigung unter 94 %, oder Lungeninfiltraten in mehr als der Hälfte der Lunge), aber nicht lebensbedrohlich und in 6 % war der klinische Verlauf kritisch bis lebensbedrohlich (mit Lungenversagen, septischem Schock oder multiplem Organversagen). Außerhalb von Wuhan/Hubei und außerhalb von China gibt es teilweise Beobachtungen, dass der Anteil milder Verläufe höher als 80 % ist. Der Anteil schwerer Erkrankungen ist auch davon abhängig, wie die Fälle identifiziert wurden. Bi et al. berichteten, dass der Anteil der schweren Fälle nur bei 3 % lag, wenn diese über Kontaktpersonennachverfolgung entdeckt wurden (14).
+這種疾病的病徵是非典型的，變化多而且差異大，從無症狀到伴有肺衰竭致死的嚴重肺炎的案例都有。因此無法對該疾病的“典型”病徵做出概括性的表述。中國紀錄的累計病例中（n=55，924例實驗室確診病例，主要來自湖北省；截至20.02.2020），在報告中常見的症狀是發燒和咳嗽（見圖一）。大約80%的案例為輕度至中度。“輕度至中度”病徵在幾個方面影響患者：有或沒有肺炎症狀，呼吸困難，血液中的氧的飽和度超過93%且經CT診斷一半以上的肺部沒有肺浸潤。其中有14%的患者感到難受（呼吸急促，血氧飽和度低於94%，或肺部浸潤超過一半）但並沒有威脅到生命。6%的臨床案例威脅到了生命（肺衰竭，敗血性休克或伴隨多個器官功能衰竭。在武漢/湖北省或中國以外，觀察表明輕度症狀的案例超過80%。當然，重症的比例取決於如何確定輕重度病例。Bi（Breidbart Index，即布雷巴特指數） 等報告指出，通過後期聯繫跟進發現重症病例的比例僅為3%。
+![圖1:中國新冠病例常伴病徵一覽（實驗室確認案例n=55，924；截至2020年2月20日）（13）。（數據來源：RKI； 圖源RKI）](https://www.rki.de/SharedDocs/Bilder/InfAZ/neuartiges_Coronavirus/Abbildung1_Erregersteckbrief.jpg?__blob=normal&v=6)
 
-Abbildung 1: Auftreten der häufigsten Symtomen bei COVID-19-Fällen in China (n = 55.924 laborbestätigte Fälle; Stand 20.02.2020) (13).
-Quelle: Robert Koch-Institut
-Das mittlere (mediane) Alter unter den chinesischen Erkrankten liegt bei 51 Jahren und rund 78 % der Fälle sind zwischen 30 und 69 Jahren alt. Die unter 20-Jährigen sind mit 2,4 % kaum betroffen. Das Infektionsrisiko ist in China für Männer und Frauen etwa gleich groß (13).
+中國患者的年齡中位數為51歲，大約78%的患者在30歲至69歲之間。不易感染的20歲以下人群患病概率僅為2.4%。男女患病的危險程度在中國的紀錄中是相當的。
+
 Durch die in Deutschland ansteigenen Fallzahlen wird die Datenlage zu demografischen Angaben und auftretenden Symptomen stabiler:
 Tabelle 2: Demografische Daten und Symptome COVID-19-Erkrankter aus Deutschland (Stand 18.03.2020)
 
