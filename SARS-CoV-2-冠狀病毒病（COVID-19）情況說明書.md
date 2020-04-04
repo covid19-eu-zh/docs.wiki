@@ -53,49 +53,56 @@ Manifestations­index	| 69–86 %
 
 中國患者的年齡中位數為51歲，大約78%的患者在30歲至69歲之間。不易感染的20歲以下人群患病概率僅為2.4%。男女患病的危險程度在中國的紀錄中是相當的。
 
-Durch die in Deutschland ansteigenen Fallzahlen wird die Datenlage zu demografischen Angaben und auftretenden Symptomen stabiler:
-Tabelle 2: Demografische Daten und Symptome COVID-19-Erkrankter aus Deutschland (Stand 18.03.2020)
+德國的感染人數在逐日上升，有關人口統計信息和症狀的數據正在趨於穩定：
+表2 來自德國的新冠患者人數與症狀統計數據（截至18.03.2020）
 
 
-Überblick zu Daten aus Deutschland
-Demografie
-Geschlechterverhältnis
-56 % männlich
-Altersmedian
-47 Jahre
-Altersverteilung
-< 5 Jahre: 0,8 %
-5–14 Jahre: 2,4 %
-15–59 Jahre: 80 %
-≥ 60 Jahre: 16,3 %
-Häufig genannte Symptome
-Husten
+德國數據描述
+人口統計
+性別比例
+56 % 男性
+病患年齡中位數
+47 歲
+年齡分段比例
+< 5 歲: 0,8 %
+5–14 歲: 2,4 %
+15–59 歲: 80 %
+≥ 60 歲: 16,3 %
+提到的普遍症狀
+咳
 55 %
-Fieber 
+發燒
 39 %
-Schnupfen
+流鼻涕
 28 %
-Halsschmerzen
+喉嚨痛
 23 %
-Atemnot
+呼吸急促
 3 %
-Weitere Symptome: Kopf- und Gliederschmerzen, Appetitlosigkeit, Gewichtsverlust, Übelkeit, Bauchschmerzen, Erbrechen, Durchfall, Konjunktivitis, Hautausschlag, Lymphknotenschwellung, Apathie, Somnolenz
-Risikogruppen für schwere Verläufe
-Obwohl schwere Verläufe auch bei Personen ohne Vorerkrankung auftreten (16) und auch bei jüngeren Patienten beobachtet wurden (17), haben die folgenden Personengruppen ein erhöhtes Risiko für schwere Verläufe:
-ältere Personen (mit stetig steigendem Risiko für schweren Verlauf ab etwa 50–60 Jahren)
-Raucher
-Personen mit bestimmten Vorerkrankungen: 
-des Herz-Kreislauf-Systems (z.B. koronare Herzerkrankung und Bluthochdruck)
-der Lunge (z.B. Asthma, chronische Bronchitis)
-Patienten mit chronischen Lebererkrankungen)
-Patienten mit Diabetes mellitus (Zuckerkrankheit)
-Patienten mit einer Krebserkrankung
-Patienten mit geschwächtem Immunsystem (z.B. aufgrund einer Erkrankung, die mit einer Immunschwäche einhergeht oder durch Einnahme von Medikamenten, die die Immunabwehr schwächen, wie z.B. Cortison)
-Schwangere: (a) Erwerb der Infektion: Aktuell gibt es keine Daten zur Empfänglichkeit für eine SARS-CoV-2-Infektion bei Schwangeren. Aufgrund der physiologischen Anpassung und immunologischen Änderungen während der Schwangerschaft kann eine erhöhte Empfänglichkeit für Infektionen durch SARS-CoV-2 nicht ausgeschlossen werden. (b) Schwere des Krankheitsverlaufs bei Schwangeren: Es gibt bisher nur wenige Studien, in denen Schwangere mit COVID-19 untersucht wurden (8, 10, 12, 18, 19). Diese vorliegenden Studien sowie die Ergebnisse des Berichts der „WHO-China Joint Mission on Coronavirus Disease 2019“ (13) geben keinen Hinweis für einen schwereren Verlauf von COVID-19 bei Schwangeren im Vergleich zu nicht-schwangeren Personen. Möglicherweise kann ein erhöhtes Risiko für einen schweren Verlauf erst in bevölkerungsbasierten Untersuchungen verlässlich untersucht werden. Für weitere Informationen, u.a. zu COVID-19 in der Schwangerschaft, siehe die FAQ des RKI
-Ungeborene Kinder: Es gibt bisher nur sehr wenige Daten zu dieser Fragestellung, insbesondere keine Langzeitdaten, daher können zu dieser Fragestellung keine validen Aussagen gemacht werden. Grundsätzlich kann hohes Fieber während des ersten Trimenons der Schwangerschaft das Risiko von Komplikationen und Fehlbildungen erhöhen.
-Kinder: Über die Verläufe bei Kindern liegen bisher ebenfalls nur sehr wenige Daten vor. Nach bisherigen Studien scheinen die Verläufe bei Kindern eher mild und unspezifisch zu sein (20).
-Bislang liegen keine Informationen zu Langzeitfolgen von COVID-19 vor.
-nach oben
+其他症狀: 頭痛和身體痛，食慾不振，體重減輕，噁心，腹痛，嘔吐，腹瀉，結膜炎，皮疹，淋巴結腫大，呆滯，嗜睡
+
+**面臨嚴重病症的高危人群**：
+沒有先前疾病的人也有患重症的可能性（16），並且年輕患者中也有重症病例的紀錄（17），但以下人群的重症風險在升高：
+· 老年人（大約50-60歲）
+· 煙民
+· 某些疾病的患者：
+  - 心血管系統的疾病（例如冠心病和高血壓）
+  - 肺部（例如哮喘，慢性支氣管炎，慢性肝病患者）
+  - 糖尿病患者
+  - 癌症患者
+  - 免疫系統減弱的患者（例如由於與免疫缺陷相關的疾病或服用可削弱免疫系統的藥物，例如Cortisone）
+
+**懷孕期的女性**：
+a）感染源: 目前尚未有證據表明孕婦容易感染新冠。由於懷孕期間的生理適應性和免疫機能的變化，不能排除孕婦易感染新冠的可能性。
+b）孕婦病症的嚴重程度：僅有少數研究對感染新冠的孕婦進行了檢查（8、10、12、18、19）。這些研究以及《 2019年世界衛生組織-中國冠狀病毒病聯合任務》的報告結果（13）均未表明，與未懷孕的人相比，孕婦的新冠的表徵更嚴重。 只有在研究的樣本總數足夠多的情況下才可能證實重症風險是否上升。欲了解包括孕期新冠的詳情，請參見#RKI 的常見問題解答FAQ。
+
+**未出生的孩子**：這個研究的數據非常有限，而且沒有長期數據，所以沒有有效證據。基本上，在懷孕的前三個月中發高燒會增加併發症與畸形兒的風險。
+
+**兒童**：兒童數據的研究有限。先前的研究表明，兒童的病症多以無症狀或輕症為主。
+
+至今還沒有關於新冠的長期後果的信息。
+
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 3.基本傳染數（R0）
 Verschiedene Studien verorten die Zahl der Zweitinfektionen, die von einem Fall ausgehen (Basisreproduktionszahl R0), zwischen 2,4 und 3,3. Dabei wurden einzelne Studien mit deutlich höheren Schätzwerten nicht berücksichtigt. Dieser Wert kann so interpretiert werden, dass bei einem R0 von etwa 3 ungefähr zwei Drittel aller Übertragungen verhindert werden müssen, um die Epidemie unter Kontrolle zu bringen (21). Das R0 in China wurde im WHO-China Joint Mission Report in der Abwesenheit von Maßnahmen als 2–2,5 angegeben (13).
