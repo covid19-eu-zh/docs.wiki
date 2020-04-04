@@ -2,17 +2,47 @@
 
 # 目錄
 
+Der Steckbrief zu COVID-19 basiert auf der laufenden Sichtung der wissenschaftlichen Literatur, inklusive der methodischen Bewertung der entsprechenden Quellen. Einige der genannten Literaturstellen sind bisher nur als Vorab-Publikation („preprint“) verfügbar, das heißt, sie wurden zwar schon der (Fach-) Öffentlichkeit zur Verfügung gestellt, aber noch nicht in einem Peer Review-Verfahren begutachtet. Die Datenbasis erweitert sich sehr rasch, daher kann nicht ausgeschlossen werden, dass Publikationen in der aktuellen Version des Steckbriefs noch nicht berücksichtigt wurden. Auch ist es möglich, dass einzelne Quellen von anderen Personen anders bewertet werden. Die hier aufgeführten Aspekte stellen eine Auswahl unter dem Schwerpunkt der epidemiologischen und Public Health relevanten Aspekte des Erregers dar. Dieser Erregersteckbrief ist ein „dynamisches Dokument“, d.h. Erweiterungen, Präzisierungen, Kürzungen werden laufend vorgenommen. Anmerkungen oder Ergänzungsvorschläge sind daher willkommen.
+
+Tabelle 1: Wesentliche Parameter zu COVID-19 im Überblick
+參數 | 值
+--- | ---
+主要傳播途徑 | 飛沫傳播
+
+德國病例 | (至 2020 年 4 月 3 日)
+--- | ---
+年齡中位數	| 49 歲
+咳嗽	| 53%
+發燒	| 42%
+流涕	| 23%
+肺炎	| 2%
+
+國際 | 研究資料
+--- | ---
+基本傳播數 R_0 |	2–3.3 （無干預）
+潛伏期（均值，範圍） | 5–6 日 （1–14 日）
+Manifestations­index	| 69–86 %
+住院時長 (中國)	| 平均至少 10 天
+住院者中呼吸機使用率 |	2–25 %
+疫苗；特效藥	| 不可用
+
 # 1.傳播途徑
+## 一般民眾（社會環境）
+這種病毒在**民眾間**之主要傳播途徑為飛沫傳播。理論上也可通過接觸傳播。
 
-Der Hauptübertragungsweg in der Bevölkerung scheint die Tröpfcheninfektion zu sein. Theoretisch möglich sind auch Schmierinfektion und eine Ansteckung über die Bindehaut der Augen.
-Tröpfcheninfektion: Es kann davon ausgegangen werden, dass die hauptsächliche Übertragung über Tröpfchen erfolgt (1, 2).
-Aerosol: keine Evidenz
-Schmierinfektion: (a) Eine Übertragung durch Schmierinfektion/Infektion durch kontaminierte Oberflächen ist prinzipiell nicht ausgeschlossen. Welche Rolle sie spielt, ist nicht bekannt. Es wurden häufig Infektionsketten identifiziert, die am besten durch eine direkte Übertragung, z.B. durch Tröpfchen, erklärbar waren. (b) Es wurden bei COVID-19-Patienten häufiger PCR-positive Stuhlproben (3-5) identifiziert. Für eine Ansteckung über Stuhl müssen Viren vermehrungsfähig sein, dies konnte bisher in einer Studie gezeigt werden (6). Deren Daten weisen jedoch darauf hin, dass dieser Nachweis eher selten gelingt.
-Konjunktiven als Eintrittspforte: In drei (von 63 untersuchten) Patienten mit COVID-19-Pneumonie waren Konjunktivalproben PCR-positiv (7). Dies ist kein eindeutiger Beleg, dass Konjunktiven als Eintrittspforte fungieren können, sollte aber – vor allem im medizinischen Bereich – angenommen werden.
-Vertikale Übertragung von der (infizierten) Mutter auf ihr Kind (vor, während, nach der Geburt): Es gibt nur wenige Studien, die diese Fragestellung untersucht haben (4, 8-12). Bei den bisher untersuchten Neugeborenen COVID-positiver Mütter konnte kein Nachweis einer Übertragung erbracht werden. Es gibt Einzelfallberichte von Neugeborenen, bei denen SARS-CoV-2 nachgewiesen wurde, in diesen Fällen ist aber unklar, ob die Übertragung während der Schwangerschaft, während der Geburt oder nach der Geburt erfolgte, sodass hieraus keine Schlussfolgerungen gezogen werden können.
-Im medizinischen Sektor sind (bis auf die vertikale Übertragung) alle potentiellen Übertragungswege von Bedeutung und müssen durch entsprechende Maßnahmen verhindert werden. Ein Hochrisikosetting sind Aerosol-produzierende Vorgänge, wie z.B. Bronchoskopie oder zahnärztliche Prozeduren.
+**飛沫傳播**：主要的傳播是通過飛沫實現的，其透過咳嗽與噴嚏形成，透過鼻、口腔和可能的眼部粘膜吸收 (1,2)。
 
-nach oben
+**氣膠傳播**：（飞沫核，小於5微米）：在实验中可以在氣膠中检测到 SARS-CoV-2病毒 (3)；即便如此，这也是人工產生的機械氣膠，與 COVID-19 患者在正常社会交往中、透过咳嗽/噴嚏中所产生的，有根本不同。此外，有兩項研究被專門設計用來檢查，在呼吸道中存在大量病毒的 COVID-19 患者，其周围的室内空气中是否有 SARS-CoV-2 病毒的 RNA，其结果始终为陰性 (4,5)。 因此，目前的研究並未给出，在正常社會交往中，SARS-CoV-2 會透過氣膠傳播的暗示 (6)。
+
+接觸傳播
+
+結膜進入
+ 
+**從（被感染的）母嬰的垂直傳播（出生前，妊娠中及透過母乳）**
+
+## 醫療領域
+
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 2.病程和人口學影響
 
