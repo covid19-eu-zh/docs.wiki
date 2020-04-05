@@ -155,6 +155,7 @@ b）孕婦病症的嚴重程度：僅有少數研究對感染新冠的孕婦進�
 # 13.從住院到 ITS 的時間
 在一個中國病例系列（見9.）中，這個時間段的中位數為1天（IQR: 0–3 天) (34)。
 ![图2](https://www.rki.de/SharedDocs/Bilder/InfAZ/neuartiges_Coronavirus/Abbildung2_Erregersteckbrief.jpg?__blob=normal&v=4)
+
 圖2: 從症狀發作初期（第0天）到進重症監護病房（ITS）的治療時間；從各種中國案例彙編中編撰而成；SB=症狀發作， KH=入院， ITS=重症監護病房，ARDS=急性呼吸窘迫綜合徵狀即急性肺衰竭。（數據來源：RKI；圖源RKI）
 [[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
