@@ -43,7 +43,6 @@ Manifestations­index	| 69–86 %
 
 ## 醫療領域
 在醫療領域（除了垂直傳播）所有潛在的傳播途徑都應重視，必須採取適當措施加以阻止。氣溶膠生成的過程屬於高風險環境，比如支氣管鏡檢查或牙科手術。
-
 [[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 2.病程和人口學影響
@@ -100,56 +99,61 @@ b）孕婦病症的嚴重程度：僅有少數研究對感染新冠的孕婦進�
 **兒童**：兒童數據的研究有限。先前的研究表明，兒童的病症多以無症狀或輕症為主。
 
 至今還沒有關於新冠的長期後果的信息。
-
 [[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 3.基本傳染數（R0）
-Verschiedene Studien verorten die Zahl der Zweitinfektionen, die von einem Fall ausgehen (Basisreproduktionszahl R0), zwischen 2,4 und 3,3. Dabei wurden einzelne Studien mit deutlich höheren Schätzwerten nicht berücksichtigt. Dieser Wert kann so interpretiert werden, dass bei einem R0 von etwa 3 ungefähr zwei Drittel aller Übertragungen verhindert werden müssen, um die Epidemie unter Kontrolle zu bringen (21). Das R0 in China wurde im WHO-China Joint Mission Report in der Abwesenheit von Maßnahmen als 2–2,5 angegeben (13).
-nach oben
+各種研究將一個病例（即基本傳染數R0）的繼發感染數定為2.4到3.3之間，估值極高的個例並沒有被考慮進去。此值意味著：當R0約為3時，如果想控制這種流行病的傳播，必須控制約三分之二的傳播途徑（21）。中國R0是在世衛組織中國聯合任務報告中給出的，未採用R值為2-2.5（13）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
-# 4.潛伏期跟傳播間隔（？）
-Die Inkubationszeit gibt die Zeit von der Ansteckung bis zum Beginn der Erkrankung an. Sie liegt im Mittel (Median) bei 5–6 Tagen (Spannweite 1 bis 14 Tage) (13, 22).
-Das serielle Intervall definiert das durchschnittliche Intervall vom Beginn der Erkrankung eines ansteckenden Falles bis zum Erkrankungsbeginn eines von diesem angesteckten Falles. Das serielle Intervall ist meistens länger als die Inkubationszeit, weil die Ansteckung im Allgemeinen erst dann erfolgt, wenn ein Fall symptomatisch geworden ist. Das serielle Intervall lag in einer Studie mit 425 Patienten im Mittel (Median) bei 7,5 (23) und in einer anderen Studie bei geschätzten vier Tagen, basierend auf der Analyse von 28 Infizierenden/Infizierten-Paaren (24).
-nach oben
+# 4.潛伏期與連續傳染間隔（？）
+潛伏期指從感染到疾病發作的時間，中位數為5-6日（範圍為1-14日）（13、22）。
+連續傳染間隔指從感染一個患者開始到感染下一個患者的間隔。連續傳染間隔通常比潛伏期長，因為傳染通常僅在患者出現症狀時才發生。在一項針對425名患者的研究中，連續傳染時間間隔的中位數為7.5日（23），而在另一項研究中，根據對28例感染者/被感染夫婦的分析，其估計傳染間隔為4日（24）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 5.傳染性持續時間
-In einer Studie mit neun Patienten wurde die Ausscheidungsdynamik vermehrungsfähiger Viren aus Proben von Rachen und Sputum untersucht (25). Abstrichproben vom Rachen enthielten vermehrungsfähige Viren bis zum vierten Tag nach Symptombeginn, aus dem Sputum bis zum achten Tag nach Symptombeginn. Weder im Stuhl (verfügbare Proben ab dem sechsten Tag nach Symptombeginn), noch im Urin oder Serum konnten vermehrungsfährige Viren (im Urin und Serum auch keine SARS-CoV-2-RNA) nachgewiesen werden.
-nach oben
+在一項針對9名患者的研究中，檢查了從喉嚨和痰液樣本中生殖病毒的排泄動態（25）。 直到症狀出現後第四天，咽部拭子樣本中都含有能繁殖的病毒；到症狀出現後第八天，痰液中含有具有繁殖能力的病毒。 糞便（症狀發作後第六天提供的樣本），尿液或血清中均無可繁殖的病毒（尿液和血清中均無新冠病毒）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 6.表現指數
-Der Manifestations-Index beschreibt den Anteil der Infizierten, die auch tatsächlich erkrankt. Drei Studien aus unterschiedlichen Settings (Kreuzfahrtschiffausbruch, evakuierte Reiserückkehrer, Kontakt-basierte Fallsuche) bezifferten Werte von 51 % (26), 69 % (27) bzw. 81 % (14).
-nach oben
+表現指數描述了實際生病的感染者比例。 來自不同背景的三項研究（遊輪暴發，回程旅客疏散，基於接觸傳染的病例搜索）得出的數字分別為51％（26），69％（27）和81％（14）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 7.漏報
-Die von Surveillance-Systemen angegebene Anzahl an Erkrankten unterliegt immer der Gefahr einer mehr oder weniger starken Verzerrung aufgrund der angewendeten Falldefinitionen. In jedem Erhebungssystem besteht die Notwendigkeit, Einzelpersonen aufgrund bestimmter Eigenschaften (Symptomatik; Labortests) zu erfassen. Somit wird immer nur eine Teilmenge erfasst. Die tatsächliche Anzahl Erkrankter muss daher häufig geschätzt werden.
-Mit aller Vorsicht und Unsicherheit könnten zwei Studien zur Schätzung der Untererfassung herangezogen werden: Eine Studie, die noch auf Daten von Januar 2020 basierte, schätzt den Anteil der Infizierten, die im Überwachungssystem von China erfasst wurden auf 5 % (21), eine zweite Studie schätzt den Anteil auf 9,2 % (28). Somit wäre die Anzahl an Infizierten um einen Faktor 20 bzw. 11 größer als angegeben.
-Sollte es in Deutschland zu einer großflächigen Verbreitung der Erkrankung in der Bevölkerung kommen, würde die Anzahl der COVID-19-Erkrankungen mit Arztbesuch mittels Modellierungen aus Daten der Arbeitsgemeinschaft Influenza geschätzt werden (31). Bei der Schätzung der Anzahl an Erkrankten mit oder ohne Arztbesuch könnten Daten aus dem GrippeWeb-Überwachungssystem (grippeweb.rki.de) herangezogen werden.
-nach oben
+根據病例的定義監察系統統計的病患人數往往或多或少有一些主觀因素在裡面。 在每個調查系統中，需要根據某些特徵（症狀或實驗室檢測）紀錄個人情況，這就意味著只有某一個人群被紀錄在案。因此真實的病患數量往往需要估計出來。
 
-# 8.死亡病例佔比，致死性
-Fall-Verstorbenen-Anteil (engl. case fatality rate, CFR): Für den Fall-Verstorbenen-Anteil könnte man die Zahl der gemeldeten verstorbenen Fälle durch die Zahl der gemeldeten Fälle, z.B. in China, teilen, oder alternativ, durch die Zahl der Fälle mit bekanntem Endpunkt (genesene und verstorbene Fälle). Ersterer Quotient würde den endgültigen Anteil unterschätzen (da noch nicht von allen Patienten der Endpunkt bekannt ist und Patienten mit längerem Krankheitsverlauf häufiger tödlich verlaufen), bei letzterem Quotient würde der endgültige Anteil überschätzt werden. Am 27.02.2020 z.B. war der erste Anteil für die von China gemeldeten Fälle 3,5 % (2.747 / 78.514), und der zweite 7,7 % (2.747 / (32.926 + 2.747)). Beide Anteile nähern sich einander an, wenn von immer mehr gemeldeten Fällen der Endpunkt bekannt ist. In den anderen chinesischen Provinzen lag der Fall-Verstorbenen-Anteil deutlich niedriger (am 26.02.2020 0,8 % (103 Todesfälle / 13.004 Fälle)), außerhalb Chinas (1,5 % (44 / 2.918)). Der (korrigierte) Fall-Verstorbenen-Anteil bei den Passagieren des Kreuzfahrtschiffs „Princess Diamond“ wurde auf 2,3 %, der (korrigierte) Infizierten-Verstorbenen-Anteil auf 1,2 % geschätzt (32). 
-Eine aktuelle Studie schätzt (unter Anwendung einer anderen Methodik) einen Fall-Verstorbenen-Anteil von 5 % in der Provinz Hubei und 0,8 % für China (ohne Hubei) (33). Guan et al. beziffern den Fall-Verstorbenen-Anteil in einer Patientengruppe von 1.099 Personen (Interquartilsbereich [IQR]: 35–58 Jahre, Mittelwert (Median): 47 Jahre) auf 8,1 % (14 / 173) unter schweren Erkrankungen (Beatmung oder Sepsis) und 0,1 % (1 / 926) bei leichten Erkrankungen (gesamt 1,4 %) (5). Unter Patienten mit sehr schwerem Verlauf (ITS oder Lungenversagen) war der Fall-Verstorbenen-Anteil 22 % (15 / 67) (5).
-Die Letalität beschreibt die Anzahl der verstorbenen Fälle als Anteil der Zahl der (tatsächlich) erkrankten Fälle. Dazu liegen keine verlässlichen Daten vor, weil die tatsächliche Anzahl erkrankter Menschen unbekannt ist und möglicherweise deutlich höher liegt als die Zahl der gemeldeten Erkrankungsfälle (siehe „Tatsächliche Anzahl Erkrankter“). Wenn tatsächlich die Zahl der erkrankten Fälle um einen Faktor 4,5–11,1 unterschätzt ist (siehe „Tatsächliche Anzahl Erkrankter“), dann beträfe das vermutlich v. a. die Zahl der (leichter) Erkrankten, die nicht durch das Überwachungssystem erfasst werden würden. Damit würde sich auch die (näher an der Wirklichkeit liegende) Letalität vermutlich um einen ähnlichen Faktor senken. 
-nach oben
+在謹慎但不確定的情況下，有兩項研究可被用於估計覆蓋率不足： 一個研究還是基於2020年1月的數據進行研究，估計中國監察系統紀錄感染人群的比例為5%（21）， 另一個研究將此比例估計為9.2%（28）。因此被感染病患的數量將比指定量高20到11倍。
+
+如果此種病毒在德國廣泛傳播，流感工作組（31）的數據模型將用於由估計有醫生就診的新冠爆發後病患的數量。 有或沒有醫生就診的病患數量差別都可以用GrippeWed （grippeweb.rki.de）的模擬系統數據估計出來。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
+
+# 8.死亡病例佔比，致死率
+死亡病例佔比（英文：Case Fatality Rate， CFR）：對於死亡病例佔比，通報的死亡病例數量除以紀錄在案的總患病人數，比如在中國那樣，或者以某一時刻為統計數字的節點（治癒和死亡案例）。前者會低估最終數值比例，因為當時還不完全掌握所有病患數據，並且那些病程較長的病患最終會走向死亡；而後者則會高估最終的數值比例。例如27.02.2020中國的第一分病例報告死亡率為3.5% （2，747/78，514），第二份病例報告為7.7%（2，747/（32，926+2，747）。當新增報告數據走向盡頭，這兩種計算方式將無限接近彼此。在中國其他省份，死者所佔百分比顯著降低（2020年2月26日為0.8％，13,004例患者中有103例死亡），而中國境外（1.5％2,918例患者中有44例死亡）。遊輪“鑽石公主”號乘客中的傷亡比例（校正過後）估計為2.3％，受感染者與死者的比例（校正過後）為1.2％（32）。
+
+一項使用不同方法做的研究估計表明湖北省的死者百分比為5％，中國其他地區（不包括湖北省）為0.8％（33）。Guan等人估計估計1099個患者（四分位間距[IQR]：35-58歲，平均（中位數）：47歲）中死於嚴重疾病（人工輔助呼吸或敗血症）的病例比例為8.1％（14/173），輕度疾病佔0.1％（1/926）（總計1.4％）（5）。在病徵非常嚴重（ITS或肺衰竭）的患者中，死者所佔的比例為22％（15/67）（5）。
+
+ 死亡率是死亡病例數與（實際）患病病例數的比例。 沒有可靠的數據，因為病人的實際人數是未知的，並且可能大大高於報告的病例數（請參閱“病人的實際人數”）。
+
+ 如果病例數量實際低估4.5-11.1（請參閱“實際病人數”），這很有可能會影響監測系統無法涵蓋的（輕症）患者的數量。同理，這也會降低致死率使其接近現實。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 9.從病發到肺炎的時間
-In einer Veröffentlichung (chinesische Fallserie [n = 1.099]) betrug diese Zeitspanne vier Tage [IQR]: 2–7 Tage) (5). 
-nach oben
+在一本出版物中（中國病例系列[n = 1,099]），這段時間是4天[IQR]：2-7天）（5）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 10.從病發到住院的時間
-In einer chinesischen Fallserie (n = 138 hospitalisierte Fälle, inkl. vieler nosokomialer Infektionen [n = 57], auch unter medizinischem Personal [n = 40]) betrug diese Zeitspanne im Mittel (Median) sieben Tage (IQR: 4–8 Tage) (34). Eine andere Studie berichtet von einer Zeitspanne von 4,5 Tagen (IQR: 2–7 Tage) für leichtere Erkrankungen und 5 Tage (IQR: 4–6,8 Tage) für schwere Verläufe (35).
-nach oben
+在一個中國病例系列中（n=138 住院病例包括許多醫院感染[n = 57]，也包括醫務人員[n = 40]），從發病到住院這段時間（中位數）為7天（IQR：4-8天） （34）。另一項研究報告指出輕度患者為4.5天（IQR：2-7天），重症患者為5天（IQR：4-6.8天）（35）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 11.從病發到急性肺衰竭（ARDS）的時間
-In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) acht Tage (IQR: 6–12 Tage) (34), und in einer anderen Veröffentlichung (n = 298 Patienten) 9 Tage (IQR: 7–11 Tage) (35).
-nach oben
+在一個中國病例系列（見9.）中，這個時間段的中位數為8天（IQR: 6–12 天) (34)，在另一個紀錄中（n=298例病患）為9天（IQR: 7–11天)（35）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 12.從病發到 ITS 的時間
-In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) 10 Tage (IQR: 6–12 Tage) (34). 
-nach oben
+在一個中國病例系列（見9.）中，這個時間段的中位數為10天（IQR: 6–12 天) (34)。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 13.從住院到 ITS 的時間
-In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) einen Tag (IQR: 0–3 Tage) (34).
+在一個中國病例系列（見9.）中，這個時間段的中位數為1天（IQR: 0–3 天) (34)。
 
 Abbildung 2: Zeiträume ausgehend vom Symptombeginn (Tag 0) bis zur Behandlung auf der Intensivstation (ITS); zusammengestellt aus verschiedenen chinesischen Fallserien; SB = Symptombeginn., KH = Krankenhausaufnahme, ITS = Aufnahme auf einer Intensivstation, ARDS = Acute Respiratory Distress Syndrome (akutes Lungenversagen).
 Quelle: Robert Koch-Institut
