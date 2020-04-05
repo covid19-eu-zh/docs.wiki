@@ -154,7 +154,7 @@ b）孕婦病症的嚴重程度：僅有少數研究對感染新冠的孕婦進�
 
 # 13.從住院到 ITS 的時間
 在一個中國病例系列（見9.）中，這個時間段的中位數為1天（IQR: 0–3 天) (34)。
-
+[https://www.rki.de/SharedDocs/Bilder/InfAZ/neuartiges_Coronavirus/Abbildung2_Erregersteckbrief.jpg?__blob=normal&v=4]
 Abbildung 2: Zeiträume ausgehend vom Symptombeginn (Tag 0) bis zur Behandlung auf der Intensivstation (ITS); zusammengestellt aus verschiedenen chinesischen Fallserien; SB = Symptombeginn., KH = Krankenhausaufnahme, ITS = Aufnahme auf einer Intensivstation, ARDS = Acute Respiratory Distress Syndrome (akutes Lungenversagen).
 Quelle: Robert Koch-Institut
 nach oben
