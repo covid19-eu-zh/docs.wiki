@@ -154,50 +154,48 @@ b）孕婦病症的嚴重程度：僅有少數研究對感染新冠的孕婦進�
 
 # 13.從住院到 ITS 的時間
 在一個中國病例系列（見9.）中，這個時間段的中位數為1天（IQR: 0–3 天) (34)。
-[https://www.rki.de/SharedDocs/Bilder/InfAZ/neuartiges_Coronavirus/Abbildung2_Erregersteckbrief.jpg?__blob=normal&v=4]
-Abbildung 2: Zeiträume ausgehend vom Symptombeginn (Tag 0) bis zur Behandlung auf der Intensivstation (ITS); zusammengestellt aus verschiedenen chinesischen Fallserien; SB = Symptombeginn., KH = Krankenhausaufnahme, ITS = Aufnahme auf einer Intensivstation, ARDS = Acute Respiratory Distress Syndrome (akutes Lungenversagen).
-Quelle: Robert Koch-Institut
-nach oben
+![图2](https://www.rki.de/SharedDocs/Bilder/InfAZ/neuartiges_Coronavirus/Abbildung2_Erregersteckbrief.jpg?__blob=normal&v=4)
+圖2: 從症狀發作初期（第0天）到進重症監護病房（ITS）的治療時間；從各種中國案例彙編中編撰而成；SB=症狀發作， KH=入院， ITS=重症監護病房，ARDS=急性呼吸窘迫綜合徵狀即急性肺衰竭。（數據來源：RKI；圖源RKI）
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 14.住院時長
-In einer chinesischen Fallserie (siehe 9.) betrug diese Zeitspanne im Mittel (Median) 10 Tage (IQR: 7–14 Tage; angegeben für die bis dahin Genesenen) (34). Diese Zahl stellt vermutlich eine Unterschätzung dar: Im Bericht der „WHO-China Joint Mission on Coronavirus Disease 2019“ wird genannt, dass milde Fälle im Mittel (Median) einen Krankheitsverlauf von zwei Wochen haben und schwere von 3–6 Wochen (13).
-nach oben
+在一個中國病例系列（見9.）中，時間中位數為10天（IQR: 7–14天，數據由治癒者組成）（34）。這個數字可能是被低估的：《 2019年世界衛生組織-中國冠狀病毒病聯合任務》的報告中指出，輕度患者的平均（中位數）治療時間為2周，一些病例治療時間達到3-6周。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 15.患者中的住院治療佔比
-Dieser Anteil gibt normalerweise einen Eindruck, welcher Anteil der Patienten einen Verlauf hatte, der schwer genug ist, um eine stationäre Behandlung zu veranlassen. Sowohl in China als auch in den vermutlich meisten anderen Ländern ist dieser Anteil jedoch dadurch verzerrt, dass laborbestätigte oder Verdachtsfälle zur Isolation und nicht wegen ihres schweren Verlaufs in ein Krankenhaus aufgenommen wurde. Daher kann dieser Anteil aktuell nicht berechnet werden. Zur Beurteilung der Häufigkeit schwerer Verläufe müssen also andere Indikatoren herangezogen werden.
-nach oben
+這個比例通常給人一種這部分病患已經嚴重到需要開始住院治療的印象。然而在中國乃至所有國家中，這個比例不足為據因為被實驗室確診或疑似的病例都已被送往醫院隔離，並不是因為病情嚴重。因此，這個比例目前無法計算。所以需要使用其他指標評估重症病例比例。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 16.需輔助呼吸的住院患者佔比
-Es gibt verschiedene Quellen mit einer weiten Spannweite zur Beatmungshäufigkeit, dabei scheint der Anteil innerhalb Hubeis mit ca. 20–25 % (34, 36, 37) deutlich höher zu sein als für ganz China (2–6 %) (5, 17, 38).
-nach oben
+各種數據來源指出，呼吸機的使用頻率很高，湖北省達到20-25%（34，36， 37），明顯高於全中國的使用比例（2-6%）（5，17，38）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 17.在 ITS 治療的住院患者佔比
-Hierzu liegen keine verlässlichen Informationen vor. In einer chinesischen Fallserie (siehe 9.) wurden 26 % (36 / 138) intensivmedizinisch behandelt (34), in einer anderen (n = 99) waren es 23 % (36). In einer Fallserie außerhalb Hubeis wurde dagegen ein Anteil von 2 % (1 / 62) auf einer Intensivstation behandelt (38).
-nach oben
+這部分信息沒有據實的來源。在一個中國病例系列（見9.）中26%（36/138）的病患接受重症監護（34）， 而在另一數據來源（n=99）中有23%（36）需要重症監護。相反地在湖北省外的一系列病例中，僅有2%（1/62）重症監護的比例。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 18.侵入性輔助呼吸與體外膜氧合（ECMO）佔比
-Hierzu liegen keine verlässlichen Informationen vor. In einer chinesischen Fallserie (inkl. vielen nosokomialen Fällen, inkl. medizinisches Personal) wurden 24 % (4 Patienten mit ECMO / 17 invasiv beatmete Patienten) mit extrakorporaler Membranoxygenierung (vorübergehende technische Lungenersatz-Therapie) versorgt (34). Chen et al. berichten von 43 % (3 Patienten mit ECMO von 7 invasiv beatmeten Patienten) (36). Eine weitere Studie berichtet von 6 % (2 Patienten mit ECMO von 32 invasiv beatmeten Patienten) (35).
-nach oben
+這部分信息沒有據實的來源。在一個中國病例系列中（包括許多醫院內病例與醫護人員），有24%（4例做了ECMO治療者/17例侵入性輔助呼吸治療者）接受了體外膜氧合治療（臨時人工肺替代療法，一種肺癌治療技術）。另一項研究報導稱有6%（32例需要侵入性呼吸療法的病患中有2例接受了ECMO治療）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 19.ITS 患者中的死亡佔比
-Hierzu liegen keine verlässlichen Informationen vor, da nicht über Kohorten in den Studien berichtet wurde, die bis zum Ende beobachtet wurden, d. h. wo bei allen ein Endpunkt bekannt war.
-nach oben
+這部分信息沒有據實的來源，因為在那些持續觀察到最後的研究中沒有將此項歸類，因此結論是眾所週知的。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
-20. Asymptomatische/präsymptomatische Ausscheidung bzw. Übertragung
-Insgesamt schwache Evidenz:
-Asymptomatische Ausscheidung: Es wurde eine asymptomatische Ausscheidung bei einer Person beschrieben, deren Ausscheidung ähnlich hoch war wie bei 17 symptomatischen Patienten (39).
-Asymptomatische Übertragung: Eine asymptomatische Person aus Wuhan infizierte möglicherweise fünf weitere Familienmitglieder (40); denkbar wäre in dem beschriebenen Kontext aber auch eine Übertragung durch eine unbekannte andere Person auf alle Familienmitglieder.
-nach oben
+20. 無症狀感染者/發病前排泄物或傳染情況
+總體證據不足：
+無症狀感染者排泄物定義：無症狀感染者的排泄物意指某人的排泄物與17例確診病患的（排泄物狀態，譯者加）相似。
 
-# 21. Tenazität; Inaktivierung des Virus auf Oberflächen
+無症狀感染者傳染情況：一位武漢的無症狀感染者可能會傳染給5名的其家庭成員（40）； 通過描述亦可考慮所有家庭成員是被一個未知患者傳染的。 
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
-Von anderen human-pathogenen Coronaviren ist bekannt, dass sie auf unbelebten Oberflächen, wie Metall, Glas oder Plastik eine gewisse Zeit überleben können. Hierbei hängt die Überlebenszeit von weiteren Einflussfaktoren wie Umgebungstemperatur und Luftfeuchtigkeit ab (41-43). Während beispielsweise in einer Studie HCoV-229E auf Plastik bereits nach 72 Stunden seine Infektiösität verlor, blieb SARS-CoV-1 auf dem selben Medium bis zu sechs Tage infektiös (41). Aufgrund der strukturellen Ähnlichkeit von SARS-CoV-1 und SARS-CoV-2 ist für SARS-CoV-2 eine ähnliche Tenazität zu erwarten. Zur Inaktivierung sind Flächendesinfektionsmittel mit nachgewiesener begrenzt viruzider Wirksamkeit geeignet (43, 44). Desinfektionsmittel mit den Wirkbereichen begrenzt viruzid PLUS und viruzid können ebenfalls eingesetzt werden (44).
-nach oben
+# 21.  韌性；表面附著病毒失活情況
+從其他人類病原體冠狀病毒（的研究，譯者加）可知，病毒可依附非活性表面存活一段時間，比如金屬，玻璃或塑料製品。他們的生存時效取決於其他影響因素，例如環境溫度和空氣濕度（41-43）。舉個例子，HCoV-229E型病毒附著在塑料表面會在72小時內失去傳染性，SARS-CoV-1型在同種培養基上則可維持傳染性長達6天（41）。由於SARS-CoV-1型與SARS-CoV-2型病毒的結構相似， 兩者擁有相似的韌性的可能性可期。具有證實了有限殺滅活性的表面消毒劑可用於滅活（43，44），也可以使用強效殺毒或病毒活性區域限制的消毒劑（44）。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 22.疫苗接種
-
-Aktuell steht kein Impfstoff zum Schutz vor COVID-19 zur Verfügung. Laut WHO befinden sich derzeit mehr als 40 Impfstoff-Kandidaten in der Entwicklung, die auf unterschiedlichen Plattformen aufbauen (z.B. DNA, RNA, Protein Subunit oder Vektor-Impfstoffe). Fast alle Kandidaten befinden sich derzeit noch in der prä-klinischen Entwicklungsphase; ein Entwickler hat die Verabreichung erster Impfstoffdosen bei Menschen im Rahmen einer Phase 1 Studie Mitte März in den USA bekannt gegeben. Weitere Entwickler haben den Beginn von klinischen Phase 1 Studien für April/Mai angekündigt.
-nach oben
+目前尚未有可接種的預防新冠的疫苗。據世界衛生組織稱，目前正在開發基於不同培養基（如DNA，RNA，蛋白亞基或再提疫苗）的40多種疫苗。現在幾乎所有備選疫苗都處於臨床前開發階段；一位開發者於三月中旬在美國宣布了人類第一批疫苗的誕生。其他開發者聲明一期臨床試驗將於四月/五月開始。
+[[頂部 | SARS CoV 2 冠狀病毒病（COVID 19）情況說明書#目錄]]
 
 # 參考文獻
 
