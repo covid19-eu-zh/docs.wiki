@@ -2,7 +2,7 @@
 
 # 目錄
 
-Der Steckbrief zu COVID-19 basiert auf der laufenden Sichtung der wissenschaftlichen Literatur, inklusive der methodischen Bewertung der entsprechenden Quellen. Einige der genannten Literaturstellen sind bisher nur als Vorab-Publikation („preprint“) verfügbar, das heißt, sie wurden zwar schon der (Fach-) Öffentlichkeit zur Verfügung gestellt, aber noch nicht in einem Peer Review-Verfahren begutachtet. Die Datenbasis erweitert sich sehr rasch, daher kann nicht ausgeschlossen werden, dass Publikationen in der aktuellen Version des Steckbriefs noch nicht berücksichtigt wurden. Auch ist es möglich, dass einzelne Quellen von anderen Personen anders bewertet werden. Die hier aufgeführten Aspekte stellen eine Auswahl unter dem Schwerpunkt der epidemiologischen und Public Health relevanten Aspekte des Erregers dar. Dieser Erregersteckbrief ist ein „dynamisches Dokument“, d.h. Erweiterungen, Präzisierungen, Kürzungen werden laufend vorgenommen. Anmerkungen oder Ergänzungsvorschläge sind daher willkommen.
+本 COVID-19 情況說明書，基於對科學文獻的持續審閱，這包括對相應出處的系統評估。目前，一些提及的參考文獻僅可作為預印本（「preprint」）使用；這意味著，雖然它們已經可供（專業的）公眾領域使用，但尚未經過同行評審。文獻數據庫正在非常迅速地擴展，因此不能排除，有著述未在當前版本的情況說明書中考慮到。同時也有可能出現，其他人對個別資料有不同的評價之情形。此處展示的角度，是以病原體的流行病學和公共衛生相關方面為重點。該病原體情況說明書是一份「動態檔案」，將不斷對其進行擴充，精確和刪減。因此，歡迎提出意見或者補充建議。
 
 Tabelle 1: Wesentliche Parameter zu COVID-19 im Überblick
 參數 | 值
